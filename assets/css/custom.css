@@ -379,3 +379,248 @@ a:active {
 .card-text.text-muted {
   color: #c5ccd3 !important;
 }
+
+/* ---------- 10. Įgūdžių modulis ---------- */
+.progress-module {
+  padding: 70px 0;
+}
+
+/* Informaciniai blokai (XP, lygis, rangas) */
+.xp-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 26px 20px;
+  background-color: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  border-top: 4px solid #ff9800;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+.xp-label {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #c5ccd3;
+}
+.xp-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Progreso juosta */
+.xp-progress {
+  padding: 24px 28px;
+  background-color: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  border-radius: 16px;
+}
+.xp-progress-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.xp-bar {
+  height: 28px;
+  background-color: color-mix(in srgb, var(--surface-color), black 40%);
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+.xp-bar-fill {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 12px;
+  background: linear-gradient(90deg, var(--accent-color), #ff9800);
+  color: #111;
+  font-weight: 700;
+  border-radius: 50px;
+}
+.xp-note {
+  margin: 10px 0 0;
+  color: #c5ccd3;
+}
+
+/* Kanban lenta */
+.kanban-column {
+  height: 100%;
+  padding: 20px;
+  background-color: color-mix(in srgb, var(--surface-color), black 15%);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+.kanban-column h3 {
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--accent-color);
+  text-align: center;
+}
+.column-planned h3 { border-color: #9e9e9e; }
+.column-learning h3 { border-color: #ff9800; }
+.column-done h3 { border-color: #4caf50; }
+
+/* Įgūdžių kortelės */
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+  padding: 16px 18px;
+  background-color: var(--surface-color);
+  border-left: 6px solid var(--accent-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.5);
+}
+.skill-card h4 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+.skill-status {
+  font-size: 0.9rem;
+  color: #c5ccd3;
+}
+.skill-xp {
+  align-self: flex-start;
+  padding: 2px 12px;
+  background-color: #ff9800;
+  color: #111;
+  font-weight: 700;
+  border-radius: 50px;
+}
+.column-planned .skill-card { border-left-color: #9e9e9e; }
+.column-learning .skill-card { border-left-color: #ff9800; }
+.column-done .skill-card { border-left-color: #4caf50; }
+
+.skills-stats-section {
+  position: relative;
+  z-index: 1;
+}
+
+.skills-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.skill-stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--surface-color, #ffffff);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.skill-stat-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--default-color, #444444);
+}
+
+.skill-stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--heading-color, #111111);
+}
+
+.progress-module .xp-info,
+.progress-module .xp-progress,
+.progress-module .kanban {
+  position: relative;
+  z-index: 1;
+}
+
+.services-animated-bg {
+  position: relative;
+  background: linear-gradient(125deg, #eef4ff, #f6f0ff, #e8f8f5, #eef4ff);
+  background-size: 320% 320%;
+  animation: servicesGradientMove 14s ease-in-out infinite;
+}
+
+.services-animated-bg > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.services-animated-bg .table,
+.services-animated-bg .service-item,
+.services-animated-bg .card {
+  background-color: rgba(255, 255, 255, 0.92);
+}
+
+@keyframes servicesGradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.about-css-shapes {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  margin-top: 1.75rem;
+  padding: 0.5rem 0;
+  min-height: 76px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.about-shape {
+  display: block;
+  flex-shrink: 0;
+}
+
+.about-shape--circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(13, 110, 253, 0.16);
+  border: 2px solid rgba(13, 110, 253, 0.5);
+  animation: floatScaleAnim 4.5s ease-in-out infinite;
+}
+
+.about-shape--triangle {
+  width: 56px;
+  height: 56px;
+  background: rgba(102, 16, 242, 0.22);
+  clip-path: polygon(50% 6%, 6% 94%, 94% 94%);
+  animation: spinShapeAnim 8s linear infinite;
+}
+
+@keyframes floatScaleAnim {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-9px) scale(1.15);
+  }
+}
+
+@keyframes spinShapeAnim {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
