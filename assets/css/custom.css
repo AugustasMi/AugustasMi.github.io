@@ -624,3 +624,45 @@ a:active {
     transform: rotate(360deg);
   }
 }
+
+.lab-contact-form .form-label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.lab-contact-form button[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.lab-form-result {
+  padding: 1.25rem;
+  border-radius: 10px;
+  background-color: rgba(13, 110, 253, 0.06);
+  border: 1px solid rgba(13, 110, 253, 0.2);
+}
+
+.lab-form-result:empty {
+  display: none;
+}
+
+.lab-form-result p {
+  margin-bottom: 0.35rem;
+}
+
+.lab-form-result .result-average {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+.lab-contact-form .is-invalid-field {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.15);
+}
+
+.lab-contact-form .field-error {
+  min-height: 1.15rem;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: #dc3545;
+}
